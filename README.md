@@ -32,6 +32,7 @@ I have developed Master/Client trade-copying components and configured an extern
 - **Projects:** https://pisces7644-cell.github.io/projects.html
 - **Development history:** https://pisces7644-cell.github.io/history.html
 - **LinkedIn:** https://www.linkedin.com/in/mahmoud-amer-9baab8a1/
+- **MQL5 profile:** https://www.mql5.com/en/users/memouz76/
 - **Email:** pisces7644@gmail.com
 
 ---
